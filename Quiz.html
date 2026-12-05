@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+     <script src="Quiz.html" defer></script>
+
+</head>
+
+<body>
+
+    <div class="topnav">
+        <div class="col-6 d-flex justify-content-start align-items-center">
+            <i class="fa fa-spinner fa-spin fa-3x fa-fw text-warning pb-3"></i>
+            <h2 class="d-inline pl-2 text-white">Small Plastic, Unequal Impacts</h2>
+        </div>
+        <a href="Index.html"> Homepage </a>
+        <a href="Facts.html"> Facts </a>
+        <a class="active" href="Quiz.html"> Quiz </a>
+        <a href="contact.html"> Contact </a>
+    </div>
+
+    <main id="main-content">
+
+        <section class="quiz-heading">
+            <h1>Test Your Knowledge!</h1>
+
+            <p>
+                How much do you know about plastic pollution,
+                microplastics and environmental inequality?
+                Take this quiz to find out!
+            </p>
+        </section>
+
+        <section class="quiz-container">
+
+            <div class="quiz-top">
+                <span id="questionNumber">Question 1 of 10</span>
+                <span id="scoreDisplay">Score: 0</span>
+            </div>
+
+            <div class="progress-track"
+                 role="progressbar"
+                 aria-label="Quiz progress"
+                 aria-valuemin="0"
+                 aria-valuemax="10"
+                 aria-valuenow="1"
+                 id="progressTrack">
+
+                <div id="progressBar"></div>
+            </div>
+
+            <div id="questionArea" aria-live="polite">
+
+                <h2 id="questionText">
+                    Loading question...
+                </h2>
+
+                <div id="answerButtons"></div>
+
+            </div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+            <div class="quiz-buttons">
+
+                <button id="nextButton" type="button" disabled>
+                    Next Question
+                </button>
+
+                <button id="restartButton" type="button" hidden>
+                    Try Again
+                </button>
+
+            </div>
+
+            <div id="resultArea" hidden>
+                <h2>Quiz Completed!</h2>
+                <p id="finalScore"></p>
+                <p id="finalMessage"></p>
+            </div>
+
+        </section>
+
+        <section class="quiz-bottom">
+            <h2>Remember!</h2>
+
+            <p>
+                Understanding plastic pollution is the first step
+                towards making more responsible choices.
+                Everyone has a role in protecting our environment.
+            </p>
+        </section>
+
+    </main>
+
+
+<div style="text-align: center;">
+    <footer>
+        <p>Copyright reserved - Small Plastics, Unequal Impacts</p>
+        <p>Developed with love Ramyashree!!</p>
+        <p>Review here: +91230404696</p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
